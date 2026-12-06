@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShahuPro - Luaj & Analizo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">♚ ShahuPro</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="play.html" class="active">Luaj & Analizo</a></li>
+                <li><a href="openings.html">Hapjet</a></li>
+                <li><a href="login.html">Hyr</a></li>
+                <li><a href="register.html" class="btn-nav">Regjistrohu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="play-layout">
+        <!-- Tabela e shahut -->
+        <section class="board-section">
+            <div class="status-bar">
+                Radha: <span id="turnIndicator" class="badge-white">E Bardha</span>
+            </div>
+            <div id="chessboard" class="chessboard"></div>
+        </section>
+
+        <!-- Paneli i analizës (aside semantik) -->
+        <aside class="analysis-panel">
+            <h2>Analiza e Lojës</h2>
+            <p class="hint">Kliko një figurë dhe më pas katrorin ku dëshiron ta lëvizësh.</p>
+            <div class="moves-box">
+                <h3>Historiku i Lëvizjeve</h3>
+                <ul id="moveHistory"></ul>
+            </div>
+            <div class="analysis-eval">
+                <strong>Vlerësimi i pozicionit:</strong>
+                <p id="evalText">Pozicion i barabartë (0.0)</p>
+            </div>
+            <button id="resetBtn" class="btn-primary full-width">Rifillo Lojën</button>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ShahuPro - Projekt Web. Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="js/chess.js"></script>
+</body>
+</html>
