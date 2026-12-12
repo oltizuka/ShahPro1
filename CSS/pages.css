@@ -1,0 +1,314 @@
+/* Slider-i (Ballina) */
+.slider-section {
+    margin-bottom: 40px;
+}
+
+.slider-container {
+    background: linear-gradient(135deg, #2b2b2b, #1a1a1a);
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    min-height: 280px;
+}
+
+.slide-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.slide-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.slide-content p {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+.slider-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: none;
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.slider-btn:hover {
+    background: var(--primary);
+}
+
+/* Kartat me Flexbox (Ballina & Hapjet) */
+.features-section h2, .openings-section h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: 8px;
+    flex: 1 1 300px;
+    max-width: 380px;
+    border-top: 3px solid var(--primary);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.tag {
+    background-color: var(--primary);
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.moves-code {
+    font-family: monospace;
+    background: #141414;
+    padding: 8px;
+    border-radius: 4px;
+    color: #a3d165 !important;
+    margin-bottom: 10px;
+}
+
+/* Faqja Luaj & Analizo (Flexbox Layout) */
+.play-layout {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.board-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.status-bar {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.badge-white { background: #fff; color: #000; padding: 4px 10px; border-radius: 4px; }
+.badge-black { background: #000; color: #fff; padding: 4px 10px; border-radius: 4px; border: 1px solid #555; }
+
+.chessboard {
+    display: flex;
+    flex-wrap: wrap;
+    width: 480px;
+    height: 480px;
+    border: 4px solid #141414;
+}
+
+.square {
+    width: 12.5%;
+    height: 12.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.square.light { background-color: var(--board-light); color: #000; }
+.square.dark { background-color: var(--board-dark); color: #000; }
+.square.selected { background-color: #f6f669 !important; }
+
+/* Paneli i Analizës */
+.analysis-panel {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: 8px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hint {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.moves-box {
+    background: #141414;
+    padding: 15px;
+    border-radius: 5px;
+    height: 220px;
+    overflow-y: auto;
+}
+
+.moves-box h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+#moveHistory {
+    list-style: none;
+    font-family: monospace;
+    font-size: 1rem;
+}
+
+#moveHistory li {
+    padding: 3px 0;
+    border-bottom: 1px solid #222;
+}
+
+.analysis-eval {
+    background: #222;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid var(--primary);
+}
+
+/* Formularët Login & Register */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-box {
+    background-color: var(--bg-card);
+    padding: 35px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--primary);
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background-color: #1e1e1e;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.password-wrapper {
+    display: flex;
+    gap: 5px;
+}
+
+.password-wrapper input {
+    flex: 1;
+}
+
+.toggle-password {
+    background-color: #444;
+    color: #fff;
+    border: none;
+    padding: 0 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.radio-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.auth-switch a {
+    color: var(--primary);
+}
+
+/* Dizajni Responsiv (Media Queries) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .chessboard {
+        width: 320px;
+        height: 320px;
+    }
+
+    .square {
+        font-size: 1.7rem;
+    }
+
+    .analysis-panel {
+        width: 100%;
+    }
+
+    .slide-content h1 {
+        font-size: 1.6rem;
+    }
+}
+
